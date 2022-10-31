@@ -11,4 +11,7 @@
    * [Escenario y Pruebas de Estrés API REST y Batch]()
    * [Documentación de la API]()
    * [Video DEMO de la aplicación]()
+   * [Archivo de configuración Jmeter](https://github.com/nicolay-dev/MISW-CLOUD-V/blob/main/testaudio.jmx)
+
+
 
