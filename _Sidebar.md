@@ -26,7 +26,7 @@
    * [Archivo de configuración Jmeter](https://github.com/nicolay-dev/MISW-CLOUD-V/blob/main/testaudio.jmx)
 
 ## Entrega 5
-   * [Arquitectura y Conclusiones]()
+   * [Arquitectura y Conclusiones](https://github.com/nicolay-dev-sp/MISW-CLOUD-V/files/10148925/Proyecto.1.entrega.5.-.Arquitectura.conclusiones.y.consideraciones.pdf)
    * [Escenario y Pruebas de Estrés API REST y Batch](https://github.com/nicolay-dev-sp/MISW-CLOUD-V/files/10148918/Entrega.5_Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
    * [Video DEMO de la aplicación]()
-   * [Archivo de configuración Jmeter]()
+   * [Archivo de configuración Jmeter](https://github.com/nicolay-dev/MISW-CLOUD-V/blob/main/testaudio.jmx)
